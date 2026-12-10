@@ -1831,3 +1831,11 @@ section{
     height: 1px;
     overflow: hidden;
 }
+
+/* iPhones/iPads don't support fixed backgrounds: they stretch the photo to the
+   whole page height and it looks blurry. Use a normal background on touch screens. */
+@media only screen and (max-width:991px), (hover:none){
+    #s1{
+        background-attachment: scroll;
+    }
+}
