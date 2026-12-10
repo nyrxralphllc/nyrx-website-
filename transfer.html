@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/v4-shims.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800;900&family=Raleway:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" type="text/css" href="style.css?v=31">
+    <title>NYRX at Ralph LLC</title>
+  </head>
+  <body>
+    <nav id="navigation" class="navbar navbar-expand-lg fixed-top">
+        <div class="container align-items-stretch">
+            <div class="logo"><a class="navbar-brand" href="index.html">NYRX at Ralph LLC<span class="dba">DBA Ralph Prescriptions</span></a></div>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="fa fa-bars"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item ">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services</a>
+            </li>
+      
+            <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="technology.html">Technology</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link nav_cta" href="transfer.html"><i class="fa-solid fa-right-left" aria-hidden="true"></i> Transfer Prescriptions</a>
+              </li>
+          </ul>
+        </div>
+    </div>
+      </nav>
+    <section class="tf_hero">
+        <div class="container" data-aos="fade-up">
+            <h1>Transfer your prescriptions to us</h1>
+            <p class="tf_lead">Tell us where your prescriptions are now. We'll call your old pharmacy and handle the transfer, so you don't have to.</p>
+            <a href="tel:7184563156" class="tf_call"><i class="fa-solid fa-phone" aria-hidden="true"></i> Prefer to call? 718-456-3156</a>
+        </div>
+    </section>
+    <section class="tf_main">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mb-4">
+                    <form id="transferForm" class="tf_card" novalidate>
+                            <div class="hp_field" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+                        <div class="tf_section">
+                            <div class="tf_head">
+                                <span class="tf_num">1</span>
+                                <div>
+                                    <h3><i class="fa-solid fa-user" aria-hidden="true"></i> Patient Details</h3>
+                                    <p>Tell us about you so we can confirm who you are with your old pharmacy.</p>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group col-md-6">
+                                    <label for="tf-first">First name *</label>
+                                    <input type="text" class="form-control" id="tf-first" autocomplete="given-name" required>
+                                </div>
+                                <div class="form-group col-md-6">
+                                    <label for="tf-last">Last name *</label>
+                                    <input type="text" class="form-control" id="tf-last" autocomplete="family-name" required>
+                                </div>
+                                <div class="form-group col-md-6">
+                                    <label for="tf-phone">Phone number *</label>
+                                    <input type="tel" class="form-control" id="tf-phone" autocomplete="tel" placeholder="(718) 555-0123" required>
+                                </div>
+                                <div class="form-group col-md-6">
+                                    <label for="tf-dob">Date of birth *</label>
+                                    <input type="date" class="form-control" id="tf-dob" autocomplete="bday" required>
+                                </div>
+                                <div class="form-group col-md-12">
+                                    <label for="tf-email">Email <span class="tf_opt">(optional)</span></label>
+                                    <input type="email" class="form-control" id="tf-email" autocomplete="email">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tf_section">
+                            <div class="tf_head">
+                                <span class="tf_num">2</span>
+                                <div>
+                                    <h3><i class="fa-solid fa-house-medical" aria-hidden="true"></i> Previous Pharmacy</h3>
+                                    <p>Tell us where your prescriptions are now so we can request the transfer.</p>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group col-md-6">
+                                    <label for="tf-pharm">Pharmacy name *</label>
+                                    <input type="text" class="form-control" id="tf-pharm" placeholder="e.g. CVS on Myrtle Ave" required>
+                                </div>
+                                <div class="form-group col-md-6">
+                                    <label for="tf-pharm-phone">Pharmacy phone number *</label>
+                                    <input type="tel" class="form-control" id="tf-pharm-phone" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tf_section">
+                            <div class="tf_head">
+                                <span class="tf_num">3</span>
+                                <div>
+                                    <h3><i class="fa-solid fa-pills" aria-hidden="true"></i> Prescriptions</h3>
+                                    <p>Transfer everything, or list the medications and Rx numbers you want to move.</p>
+                                </div>
+                            </div>
+                            <label class="tf_check">
+                                <input type="checkbox" id="tf-all" checked>
+                                <span class="tf_box"><i class="fa-solid fa-check" aria-hidden="true"></i></span>
+                                Transfer all of my medications
+                            </label>
+                            <div class="form-group tf_meds" id="tf-meds-wrap" hidden>
+                                <label for="tf-meds">Medications to transfer *</label>
+                                <textarea class="form-control" id="tf-meds" rows="4" placeholder="One per line, e.g.&#10;Lisinopril 10mg – Rx #1234567&#10;Metformin 500mg – Rx #7654321"></textarea>
+                            </div>
+                        </div>
+
+                        <div class="tf_section">
+                            <div class="tf_head">
+                                <span class="tf_num">4</span>
+                                <div>
+                                    <h3><i class="fa-solid fa-comment-medical" aria-hidden="true"></i> Notes for the Pharmacy <span class="tf_opt">(optional)</span></h3>
+                                    <p>Anything we should know? You can also verify your insurance when you pick up your medication.</p>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="tf-notes" class="sr-only">Questions or comments</label>
+                                <textarea class="form-control" id="tf-notes" rows="3" maxlength="256" placeholder="Questions or comments"></textarea>
+                                <small class="tf_count"><span id="tf-count">0</span> / 256</small>
+                            </div>
+                        </div>
+
+                        <div class="tf_footer">
+                            <label class="tf_check">
+                                <input type="checkbox" id="tf-consent">
+                                <span class="tf_box"><i class="fa-solid fa-check" aria-hidden="true"></i></span>
+                                I authorize NYRX at Ralph LLC (DBA Ralph Prescriptions) to contact my previous pharmacy and transfer my prescriptions.
+                            </label>
+                            <p class="tf_status" id="tf-status" role="status"></p>
+                            <button type="submit" class="tf_submit" id="tf-submit" disabled><i class="fa-solid fa-right-left" aria-hidden="true"></i> Submit Transfer</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-lg-4">
+                    <aside class="tf_side">
+                        <h4>How it works</h4>
+                        <ol class="tf_steps">
+                            <li><span><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i></span><div><strong>Fill out the form</strong>It takes about two minutes.</div></li>
+                            <li><span><i class="fa-solid fa-right-left" aria-hidden="true"></i></span><div><strong>We do the transfer</strong>We contact your old pharmacy for you.</div></li>
+                            <li><span><i class="fa-solid fa-truck-fast" aria-hidden="true"></i></span><div><strong>Get your medication</strong>Pick it up in store or get free delivery in New York.</div></li>
+                        </ol>
+                        <div class="tf_help">
+                            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                            <div>Questions? Call us<br><a href="tel:7184563156">+1 718-456-3156</a></div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer id="footer">
+        <div class="footer_top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 col-md-4 footer_contact">
+                        <h3>NYRX at Ralph LLC</h3>
+                        <p>820 Wyckoff Ave<br> 
+                            Brooklyn<br>
+                            New York <br>
+                            United States<br>
+                            11237<br><br>
+                            <a href="tel:7184563156"><strong>Phone :</strong> <br>+1 718-456-3156<br></a>
+                            <a href="tel:7184177159"><strong>Fax :</strong> <br>+1 718-417-7159<br></a>
+                        <a href="mailto:info@nyrxatralph.com"><strong>Email :</strong> <br>info@nyrxatralph.com</a>
+                        </p>
+                    </div>
+                    <div class="col-lg-4 col-md-4 footer_links">
+                        <h4>Useful Links</h4>
+                        <ul>
+                            <li>
+                                <i class="fa fa-chevron-right"></i> <a href="index.html">Home</a>
+                            </li>
+                            <li>
+                                <i class="fa fa-chevron-right"></i> <a href="services.html">Services</a>
+                            </li>
+                            <li>
+                                <i class="fa fa-chevron-right"></i> <a href="terms.html">Terms of Service</a>
+                            </li>
+                            <li>
+                                <i class="fa fa-chevron-right"></i> <a href="privacy.html">Privacy Policy</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-4 col-md-4 footer_links">
+                        <h4>Our Services</h4>
+                        <ul>
+                            <li>
+                                <i class="fa fa-chevron-right"></i> <a href="services.html">Prescriptions</a>
+                            </li>
+                            <li>
+                                <i class="fa fa-chevron-right"></i> <a href="services.html">Vaccines</a>
+                            </li>
+                            <li>
+                                <i class="fa fa-chevron-right"></i> <a href="services.html">OTC Medicines</a>
+                            </li>
+                            <li>
+                                <i class="fa fa-chevron-right"></i> <a href="services.html">DMV Eye Test</a>
+                            </li>
+                            <li>
+                                <i class="fa fa-chevron-right"></i> <a href="services.html">FAX</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container d-md-flex py-4">
+            <div class="mr-md-auto text-center text-md-left">
+                <div class="copyright">
+                    <p class="mb-0">&#169; Copyright <strong>NYRX at Ralph LLC</strong> All Rights Reserved </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <a href="#" class="back_to_top d-flex align-items-center justify-content-center">
+        <i class="fa fa-arrow-up"></i>
+    </a>
+
+   
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script type="text/javascript" src="script.js?v=6"></script>
+  </body>
+</html>
