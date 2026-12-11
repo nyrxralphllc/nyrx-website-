@@ -140,3 +140,32 @@ function sendForm(data, button, status, statusClass, onSuccess) {
         });
     });
 })();
+
+
+// Service cards: click, tap or press Enter/Space to flip and show details.
+(function () {
+    var cards = document.querySelectorAll('.flip_card');
+    Array.prototype.forEach.call(cards, function (card) {
+        var front = card.querySelector('.flip_front');
+        var back = card.querySelector('.flip_back');
+        var links = back.querySelectorAll('a');
+        function toggle() {
+            var on = card.classList.toggle('flipped');
+            card.setAttribute('aria-pressed', on ? 'true' : 'false');
+            front.setAttribute('aria-hidden', on ? 'true' : 'false');
+            back.setAttribute('aria-hidden', on ? 'false' : 'true');
+            Array.prototype.forEach.call(links, function (a) { a.tabIndex = on ? 0 : -1; });
+        }
+        card.addEventListener('click', function (e) {
+            if (e.target.closest('a')) return;
+            toggle();
+        });
+        card.addEventListener('keydown', function (e) {
+            if (e.target !== card) return;
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                toggle();
+            }
+        });
+    });
+})();

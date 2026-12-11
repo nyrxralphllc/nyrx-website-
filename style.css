@@ -1839,3 +1839,177 @@ section{
         background-attachment: scroll;
     }
 }
+
+/***service flip cards***/
+.flip_card{
+    perspective: 1200px;
+    cursor: pointer;
+    border-radius: 16px;
+    outline: none;
+}
+.flip_card:focus-visible{
+    box-shadow: 0 0 0 3px rgba(28,111,209,0.45);
+}
+.flip_inner{
+    position: relative;
+    display: grid;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.6s cubic-bezier(.4,.2,.2,1);
+}
+.flip_card.flipped .flip_inner{
+    transform: rotateY(180deg);
+}
+.flip_front, .flip_back{
+    grid-area: 1 / 1;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+}
+.treatments .flip_front{
+    height: 100%;
+}
+.flip_back{
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    border-radius: 16px;
+    background: var(--brand-gradient);
+    background-origin: border-box;
+    color: #fff;
+    box-shadow: 0 16px 36px rgba(7,31,120,0.2);
+}
+.flip_back h4{
+    font-family: 'Raleway', sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+.flip_back ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.flip_back li{
+    font-family: 'Open Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+.flip_back li i{
+    font-size: 12px;
+    margin-right: 8px;
+    color: #C8E5FF;
+}
+.flip_link{
+    display: inline-block;
+    margin-top: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: underline;
+}
+.flip_link:hover{
+    color: #C8E5FF;
+}
+.flip_hint{
+    display: block;
+    margin-top: auto;
+    padding-top: 14px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    color: #1C6FD1;
+}
+.flip_back .flip_hint{
+    color: rgba(255,255,255,0.8);
+}
+.flip_hint i{
+    margin-right: 5px;
+}
+.flip_card.flipped .flip_front{
+    transform: none !important;
+}
+@media only screen and (max-width:767px){
+    .treatments .t1.flip_front{
+        flex-wrap: wrap;
+    }
+    .treatments .flip_front .flip_hint{
+        flex-basis: 100%;
+        padding-left: 66px;
+        padding-top: 10px;
+    }
+    .flip_back{
+        padding: 20px;
+    }
+    .flip_back h4{
+        font-size: 17px;
+        margin-bottom: 10px;
+    }
+    .flip_back li{
+        font-size: 14px;
+        margin-bottom: 5px;
+    }
+}
+@media (prefers-reduced-motion: reduce){
+    .flip_inner{
+        transition: none;
+    }
+}
+
+/***opening hours in the hero***/
+#s1 .hero_hours{
+    display: inline-flex;
+    align-items: center;
+    margin-top: 26px;
+    padding: 12px 24px;
+    border-radius: 50px;
+    background: #071F78;
+    border: 1px solid rgba(255,255,255,0.35);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    color: #fff;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 15px;
+}
+#s1 .hero_hours > i{
+    font-size: 18px;
+    margin-right: 14px;
+    color: #C8E5FF;
+}
+#s1 .hero_hours ul{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+#s1 .hero_hours li + li{
+    margin-left: 18px;
+    padding-left: 18px;
+    border-left: 1px solid rgba(255,255,255,0.3);
+}
+#s1 .hero_hours li span{
+    font-weight: 700;
+    margin-right: 4px;
+}
+@media only screen and (max-width:767px){
+    #s1 .hero_hours{
+        margin-top: 18px;
+        padding: 14px 20px;
+        border-radius: 14px;
+        font-size: 14px;
+        text-align: left;
+    }
+    #s1 .hero_hours ul{
+        flex-direction: column;
+    }
+    #s1 .hero_hours li + li{
+        margin: 4px 0 0 0;
+        padding: 0;
+        border: none;
+    }
+}
