@@ -2013,3 +2013,48 @@ section{
         border: none;
     }
 }
+
+/* phones: same layout on every service card (icon left, text and hint beside it) */
+@media only screen and (max-width:767px){
+    .treatments .t1.flip_front{
+        display: grid;
+        grid-template-columns: 50px 1fr;
+        grid-template-rows: auto 1fr;
+        column-gap: 16px;
+        align-items: start;
+    }
+    .treatments .flip_front .p23{
+        grid-column: 1;
+        grid-row: 1 / span 2;
+        margin: 0;
+    }
+    .treatments .flip_front .member_info{
+        grid-column: 2;
+        grid-row: 1;
+        min-width: 0;
+    }
+    .treatments .flip_front .flip_hint{
+        grid-column: 2;
+        grid-row: 2;
+        align-self: end;
+        padding-left: 0;
+        text-align: left;
+    }
+}
+
+/***contact map***/
+.contact .map_col{
+    width: 100%;
+}
+.contact .map_frame{
+    display: block;
+    width: 100%;
+    height: 320px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(7,31,120,0.12);
+}
+@media only screen and (max-width:767px){
+    .contact .map_frame{
+        height: 260px;
+    }
+}
